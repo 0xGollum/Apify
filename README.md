@@ -5,7 +5,7 @@ you *what just changed that's worth acting on* — a price shortening before a r
 volume landing today, a company that just filed to raise money. Not raw scrapes. Named signals,
 small structured datasets, built to run on a schedule.
 
-**▶ All 32 actors on the Apify Store → [apify.com/0xgollum](https://apify.com/0xgollum)**
+**▶ All the actors on the Apify Store → [apify.com/0xgollum](https://apify.com/0xgollum)**
 
 ---
 
