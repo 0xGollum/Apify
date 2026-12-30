@@ -510,5 +510,5 @@ your own App Password to unlock it).
 
 ---
 
-<sub>Also: <a href="https://github.com/0xGollum/Android">X Light — a customizable flashlight app on Google Play</a></sub><br>
+<sub>Also: <a href="https://github.com/0xGollum/Apps">X Light — a customizable flashlight app on Google Play</a></sub><br>
 <sub>Built and maintained by <a href="https://apify.com/0xgollum">0xGollum</a> · signals, not spreadsheets · <a href="https://x.com/Gollum0x58577">@Gollum0x58577</a></sub>
